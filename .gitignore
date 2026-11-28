@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Build (see build.ps1) ---
+# private build environment (PyInstaller + Pillow)
+.build-venv/
+# PyInstaller work files and generated .spec
+build/
+# DiskLens.exe - rebuild with .\build.ps1
+dist/
+*.spec
+
+# --- Local virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Reports exported from the app ---
+disklens_report*.csv
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Local tool settings ---
+.claude/settings.local.json

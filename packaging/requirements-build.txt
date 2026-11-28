@@ -1,0 +1,3 @@
+# Build-time only (installed into .build-venv by build.ps1). The app itself needs only the standard library.
+pyinstaller==6.11.1
+pillow==11.0.0
